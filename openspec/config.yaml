@@ -49,6 +49,7 @@ context: |
   ## Testing
   Target 90%+ line coverage for core modules; Mockito unit isolation;
   Pax Exam OSGi integration tests; AAA (Arrange-Act-Assert) pattern.
+skillsScope: project
 
 # Per-artifact rules (optional)
 # rules:
